@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0B253C"/>
+  <circle cx="1040" cy="120" r="180" fill="#F4B942" opacity=".12"/>
+  <circle cx="1040" cy="120" r="56" fill="#F4B942"/>
+  <path d="M60 520 H420 l24 -36 l24 66 l24 -90 l24 78 l18 -18 H1140" fill="none" stroke="#12B886" stroke-width="6" stroke-linejoin="round"/>
+  <text x="80" y="200" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="84" font-weight="800" fill="#FFFFFF">Heliobio<tspan fill="#12B886">tracK</tspan></text>
+  <text x="84" y="270" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="30" font-weight="600" fill="#F4B942">Connect the animal. Anticipate risks. Transform livestock farming.</text>
+  <text x="84" y="330" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="24" fill="#CBD5E1">HBT · AgriTech · Algeria</text>
+</svg>
