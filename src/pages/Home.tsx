@@ -46,13 +46,9 @@ const HOTSPOT_ICONS: Record<string, LucideIcon> = {
   comfort: Activity,
 };
 
-function Credit() {
-  const { t, path } = useI18n();
-  return (
-    <Link to={path('/legal#credits')} className="text-[0.7rem] text-muted underline decoration-dotted underline-offset-2 hover:text-navy">
-      {t.home2.photoCredit}
-    </Link>
-  );
+function FieldNote() {
+  const { t } = useI18n();
+  return <span className="text-[0.7rem] text-muted">{t.photos.fieldNote}</span>;
 }
 
 export default function Home() {
@@ -114,9 +110,9 @@ export default function Home() {
       <section className="bg-glacier py-16 sm:py-24" aria-labelledby="climate-title">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8 2xl:max-w-[88rem]">
           <figure className="lg:col-span-7">
-            <PhotoImg photo={{ name: 'algeria-tikjda', alt: t.photos.tikjda }} className="aspect-[3/2] w-full rounded-[1.75rem]" sizes="(min-width: 1024px) 58vw, 100vw" />
+            <PhotoImg photo={{ name: 'field-herd-dust', alt: t.photos.herdDust }} className="aspect-[3/2] w-full rounded-[1.75rem]" sizes="(min-width: 1024px) 58vw, 100vw" />
             <figcaption className="mt-2 flex justify-end">
-              <Credit />
+              <FieldNote />
             </figcaption>
           </figure>
           <div className="lg:col-span-5">
@@ -198,9 +194,9 @@ export default function Home() {
             <p className="mt-5 text-xs text-muted">{h2.prototypeNote}</p>
           </div>
           <figure>
-            <PhotoImg photo={{ name: 'cow-portrait', alt: t.photos.cowPortrait }} className="aspect-[4/3] w-full rounded-[1.75rem]" />
+            <PhotoImg photo={{ name: 'field-cow-side', alt: t.photos.cowSide }} className="aspect-[4/3] w-full rounded-[1.75rem]" />
             <figcaption className="mt-2 flex justify-end">
-              <Credit />
+              <FieldNote />
             </figcaption>
           </figure>
         </div>
@@ -279,7 +275,7 @@ export default function Home() {
             </ButtonLink>
           </div>
           <div className="relative overflow-hidden rounded-[1.5rem]">
-            <PhotoImg photo={{ name: 'solar-field', alt: t.photos.solar }} className="absolute inset-0 h-full w-full" />
+            <PhotoImg photo={{ name: 'field-farm', alt: t.photos.farm }} className="absolute inset-0 h-full w-full" />
             <div className="absolute inset-0 bg-gradient-to-t from-white via-white/85 to-white/20" aria-hidden="true" />
             <div className="relative flex h-full min-h-72 flex-col justify-end p-7">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-vital-700">{h2.validationEyebrow}</p>
@@ -289,7 +285,7 @@ export default function Home() {
                 <ButtonLink to={path('/validation')} variant="secondary" icon={ArrowRight}>
                   {t.nav.validation}
                 </ButtonLink>
-                <Credit />
+                <FieldNote />
               </div>
             </div>
           </div>
@@ -337,9 +333,9 @@ export default function Home() {
             </div>
           </div>
           <figure>
-            <PhotoImg photo={{ name: 'cow-front', alt: t.photos.cowFront }} className="aspect-[16/10] w-full rounded-[1.75rem]" />
+            <PhotoImg photo={{ name: 'field-install-holstein', alt: t.photos.install }} className="aspect-[4/3] w-full rounded-[1.75rem]" />
             <figcaption className="mt-2 flex justify-end">
-              <Credit />
+              <FieldNote />
             </figcaption>
           </figure>
         </div>

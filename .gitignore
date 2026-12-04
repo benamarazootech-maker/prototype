@@ -15,3 +15,6 @@ cf.env
 
 # Local tooling
 .claude/
+
+# Originaux des photos de terrain (visages non floutés) — jamais versionnés
+assets-src/field-private/

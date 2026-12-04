@@ -14,3 +14,7 @@ modifiées sont diffusées sous la même licence que l'original.
 | `solar-field-*.webp` (recadrée) | [Agrivoltaics - 51413643978.jpg](https://commons.wikimedia.org/wiki/File:Agrivoltaics_-_51413643978.jpg) | UC Davis College of Engineering | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
 Les originaux non optimisés sont conservés dans `assets-src/photos/` (non publiés).
+
+## Photos de terrain HBT (fichiers field-*)
+
+Photos fournies par l'équipe HBT. Visages floutés, métadonnées supprimées. Originaux non versionnés (assets-src/field-private/). Traitement : scripts/process-field-photos.mjs.

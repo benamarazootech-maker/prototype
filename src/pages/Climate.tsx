@@ -48,7 +48,7 @@ export default function Climate() {
   usePageMeta(C.title, C.intro);
   return (
     <>
-      <PageHeader eyebrow={C.eyebrow} title={C.title} intro={C.intro} photo={{ name: 'cow-grazing', alt: t.photos.cowGrazing }} />
+      <PageHeader eyebrow={C.eyebrow} title={C.title} intro={C.intro} photo={{ name: 'field-herd-dust', alt: t.photos.herdDust }} />
       <Section tone="light">
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {C.items.map((it, i) => {

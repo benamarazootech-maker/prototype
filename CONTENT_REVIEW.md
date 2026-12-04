@@ -67,3 +67,11 @@ Toutes marquées `toVerify` dans `src/data/content.ts` (vérifier auteurs, anné
 
 Les textes EN et AR ont été rédigés en même temps que le français. Une relecture par une personne
 arabophone de la terminologie agricole/vétérinaire (ex. « مستثمرة فلاحية », « الرعي الواسع ») est recommandée.
+
+## Photos de terrain — à confirmer avant publication
+
+- Consentement des personnes photographiées, et autorisation parentale pour l'enfant (visage flouté).
+- Accord de l'exploitation.
+- Propriété intellectuelle : l'apparence extérieure du prototype peut-elle être divulguée (brevet / dessin non déposé) ?
+- Capture de l'application : confirmer que les données (identifiant, localisation Saïda) sont des données de test.
+- Le modèle 3D conceptuel diffère du prototype visible sur les photos.

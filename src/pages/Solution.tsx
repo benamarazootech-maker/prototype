@@ -59,7 +59,7 @@ export default function Solution() {
 
   return (
     <>
-      <PageHeader eyebrow={S.eyebrow} title={S.title} intro={S.intro} photo={{ name: 'solar-field', alt: t.photos.solar }} />
+      <PageHeader eyebrow={S.eyebrow} title={S.title} intro={S.intro} photo={{ name: 'field-device-closeup', alt: t.photos.device }} />
 
       <Section tone="light">
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4" onMouseEnter={() => setAuto(false)} onFocus={() => setAuto(false)}>
