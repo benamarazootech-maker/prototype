@@ -26,6 +26,11 @@ Environnement : Windows 10 · Node.js 26.14.0 · navigateur intégré **Chromium
 3. **Contraste** : Deep Emerald `#087F5B` sur Soft Mint / Glacier = 4,42:1 (< 4,5) → jeton texte `vital-700` assombri à `#06704F` ; texte `slate-400` sur blanc (2,6:1) remplacé.
 4. **Avertissement React** `fetchPriority` (React 18) → attribut `fetchpriority` en minuscules.
 5. **Proportions 3D** : sangle surdimensionnée, tête de la silhouette bovine mal orientée → corrigées.
+6. **Production — CSP** : la directive `font-src 'self'` bloquait les petites polices que Vite intègre en `data:` (erreurs console sur le site déployé) → `font-src 'self' data:`.
+
+## Vérifié en production (https://heliobiotrack-a-391c.vercel.app)
+
+- Déploiement Vercel `READY` (commit V2), accueil FR rendu, 4 photos chargées, visionneuse 3D chargée à la demande (canvas WebGL actif).
 
 ## Non exécutés
 
