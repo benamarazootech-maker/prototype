@@ -48,7 +48,7 @@ export default function Climate() {
   usePageMeta(C.title, C.intro);
   return (
     <>
-      <PageHeader eyebrow={C.eyebrow} title={C.title} intro={C.intro} />
+      <PageHeader eyebrow={C.eyebrow} title={C.title} intro={C.intro} photo={{ name: 'cow-grazing', alt: t.photos.cowGrazing }} />
       <Section tone="light">
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {C.items.map((it, i) => {
@@ -77,7 +77,7 @@ export default function Climate() {
           <Card className="bg-mist">
             <h3 className="font-bold">{C.thiTitle}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{C.thiText}</p>
-            <p className="ltr-island mt-4 overflow-x-auto rounded-xl bg-navy px-4 py-3 font-mono text-xs text-vital sm:text-sm">{C.thiFormula}</p>
+            <p className="ltr-island mt-4 overflow-x-auto rounded-xl bg-white px-4 py-3 font-mono text-xs text-vital-700 ring-1 ring-line sm:text-sm">{C.thiFormula}</p>
           </Card>
         </div>
       </Section>

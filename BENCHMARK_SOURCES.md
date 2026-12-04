@@ -9,6 +9,12 @@ explicitement marquée « à vérifier » (certitude faible).
 
 Aucune information HBT confidentielle ne doit être utilisée ni transmise lors de cette recherche.
 
+### Mise à jour V2 (2026-12-04)
+
+La refonte V2 a porté sur le design, la 3D, les photos, la navigation et l'accessibilité. **La recherche
+documentaire concurrentielle n'a toujours pas été effectuée** : les statuts restent « Information non vérifiée ».
+C'est le principal chantier de contenu restant (sources officielles, date de consultation, niveau de certitude).
+
 ## Produits listés
 
 | Fabricant | Produit (à préciser au modèle exact) | Site officiel | Consulté le |

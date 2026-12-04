@@ -1,22 +1,33 @@
 @import 'tailwindcss';
 
+/* HBT Solar Intelligence — design tokens (voir DESIGN_SYSTEM.md) */
 @theme {
-  --color-navy: #0b253c;
+  /* Marque */
+  --color-midnight: #071827;
+  --color-navy: #0b253c; /* Deep Ocean */
   --color-navy-900: #0e2c47;
   --color-navy-800: #123452;
   --color-navy-700: #1c4566;
   --color-navy-600: #2a5a80;
-  --color-vital: #12b886;
-  --color-vital-700: #0a7c5c;
-  --color-vital-50: #e7f8f2;
-  --color-solar: #f4b942;
-  --color-solar-800: #8a5a00;
+  --color-vital: #12b886; /* Emerald Intelligence — fonds, icônes, traits (pas de petit texte sur blanc) */
+  --color-vital-700: #06704f; /* Deep Emerald (texte) — ≥ 4.5:1 sur blanc, Soft Mint et Glacier */
+  --color-vital-600: #087f5b; /* Deep Emerald (marque) — icônes, bordures, grands titres */
+  --color-vital-50: #ddf7ec; /* Soft Mint */
+  --color-solar: #f4b942; /* Solar Gold — fonds, icônes */
+  --color-solar-800: #8a5a00; /* texte ambre accessible */
   --color-solar-50: #fef6e4;
+  /* Neutres clairs */
+  --color-glacier: #eaf2f5;
+  --color-mist: #f8fafc; /* Cloud White */
+  --color-line: #e2e8f0; /* Border Gray */
+  --color-ink: #0b253c;
+  --color-muted: #475569; /* Slate Text */
+  --color-faint: #94a3b8; /* Muted Gray — décor uniquement */
+  /* Sémantique */
   --color-alert: #ef4444;
   --color-alert-700: #b91c1c;
-  --color-mist: #f8fafc;
-  --color-ink: #0b253c;
-  --color-muted: #475569;
+  --color-info: #2563eb;
+  --color-info-50: #eff6ff;
 
   --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
   --font-arabic: 'Cairo', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
@@ -42,6 +53,44 @@
     font-variant-numeric: tabular-nums;
     letter-spacing: -0.01em;
   }
+}
+
+/* Typographie fluide */
+.t-display {
+  font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+.t-h1 {
+  font-size: clamp(1.9rem, 1.4rem + 2.2vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+.t-h2 {
+  font-size: clamp(1.55rem, 1.25rem + 1.3vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 800;
+}
+.t-lead {
+  font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.2rem);
+  line-height: 1.65;
+}
+html[lang='ar'] .t-display,
+html[lang='ar'] .t-h1,
+html[lang='ar'] .t-h2 {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+/* Fond clair scientifique : grille très légère */
+.bg-grid-light {
+  background-image:
+    linear-gradient(rgba(11, 37, 60, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 37, 60, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
 
 /* Motif de grille scientifique discret pour les bandeaux sombres */

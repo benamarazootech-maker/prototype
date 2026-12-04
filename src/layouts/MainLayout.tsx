@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Globe, Menu, X } from 'lucide-react';
 import Logo from '../components/Logo';
@@ -118,13 +119,15 @@ function Header() {
 
         <div className="hidden items-center gap-3 xl:flex">
           <LanguageSwitcher />
-          <Link to={path('/demo')} className="rounded-full bg-navy px-4 py-2 text-sm font-semibold text-white hover:bg-navy-700">
+          <Link to={path('/demo')} className="inline-flex min-h-10 items-center rounded-full bg-navy px-4 py-2 text-sm font-semibold text-white hover:bg-navy-700">
             {t.home.ctaDemo}
           </Link>
         </div>
 
         <div className="flex items-center gap-2 xl:hidden">
-          <LanguageSwitcher compact />
+          <div className="hidden sm:block">
+            <LanguageSwitcher compact />
+          </div>
           <button
             type="button"
             onClick={() => setMobile((m) => !m)}
@@ -138,30 +141,82 @@ function Header() {
         </div>
       </div>
 
-      {mobile && (
-        <nav id="mobile-menu" aria-label={t.nav.mainNav} className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 pb-6 xl:hidden">
+      {mobile && <MobilePanel onClose={() => setMobile(false)} linkCls={linkCls} />}
+    </header>
+  );
+}
+
+/** Panneau mobile glissant : verrouille le défilement, piège le focus, se ferme avec Échap. */
+function MobilePanel({ onClose, linkCls }: { onClose: () => void; linkCls: (s: { isActive: boolean }) => string }) {
+  const { t, path } = useI18n();
+  const panelRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const opener = document.activeElement as HTMLElement | null;
+    const focusables = () => [...(panelRef.current?.querySelectorAll<HTMLElement>('a, button') ?? [])];
+    focusables()[0]?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab') return;
+      const f = focusables();
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) {
+        e.preventDefault();
+        f[f.length - 1].focus();
+      } else if (!e.shiftKey && document.activeElement === f[f.length - 1]) {
+        e.preventDefault();
+        f[0].focus();
+      }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      document.removeEventListener('keydown', onKey);
+      opener?.focus?.();
+    };
+  }, []);
+
+  return createPortal(
+    <div className="fixed inset-0 z-50 xl:hidden" role="dialog" aria-modal="true" aria-label={t.nav.menu} dir={document.documentElement.dir || 'ltr'}>
+      <button type="button" className="absolute inset-0 bg-navy/30 backdrop-blur-[2px]" onClick={onClose} aria-label={t.nav.close} tabIndex={-1} />
+      <div
+        ref={panelRef}
+        className="absolute inset-y-0 end-0 flex w-[min(22rem,88vw)] flex-col bg-white shadow-2xl"
+        style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+      >
+        <div className="flex h-16 items-center justify-between border-b border-line px-4">
+          <LanguageSwitcher />
+          <button type="button" onClick={onClose} className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-navy hover:bg-mist" aria-label={t.nav.close}>
+            <X className="h-6 w-6" aria-hidden="true" />
+          </button>
+        </div>
+        <nav id="mobile-menu" aria-label={t.nav.mainNav} className="flex-1 overflow-y-auto px-3 pb-4">
           {NAV.map((n) =>
             isGroup(n) ? (
               <div key={n.key} className="pt-4">
                 <p className="px-3 pb-1 text-xs font-bold uppercase tracking-widest text-muted">{t.nav[n.key]}</p>
                 {n.items.map((it) => (
-                  <NavLink key={it.key} to={path(it.to)} className={linkCls}>
+                  <NavLink key={it.key} to={path(it.to)} onClick={onClose} className={(s) => `${linkCls(s)} min-h-11 py-2.5`}>
                     {t.nav[it.key]}
                   </NavLink>
                 ))}
               </div>
             ) : (
-              <NavLink key={n.key} to={path(n.to)} className={(s) => `${linkCls(s)} mt-3 font-semibold`}>
+              <NavLink key={n.key} to={path(n.to)} onClick={onClose} className={(s) => `${linkCls(s)} mt-3 min-h-11 py-2.5 font-semibold`}>
                 {t.nav[n.key]}
               </NavLink>
             ),
           )}
-          <Link to={path('/demo')} className="mt-5 block rounded-full bg-navy px-4 py-3 text-center text-sm font-semibold text-white">
-            {t.home.ctaDemo}
-          </Link>
         </nav>
-      )}
-    </header>
+        <div className="border-t border-line p-4">
+          <Link to={path('/demo')} onClick={onClose} className="block rounded-full bg-navy px-4 py-3 text-center text-sm font-semibold text-white">
+            {t.home2.ctaDemo}
+          </Link>
+        </div>
+      </div>
+    </div>,
+    document.body,
   );
 }
 
@@ -211,6 +266,7 @@ function Footer() {
           [t.nav.faq, '/faq'],
           [t.nav.privacy, '/privacy'],
           [t.nav.legal, '/legal'],
+          [t.footer.credits, '/legal#credits'],
         ])}
       </div>
       <div className="border-t border-white/10">

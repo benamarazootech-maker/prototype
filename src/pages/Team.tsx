@@ -16,15 +16,15 @@ export default function Team() {
             const info = T.members[m.id as keyof typeof T.members];
             return (
               <li key={m.id} className="overflow-hidden rounded-3xl border border-slate-200 bg-white">
-                <div className="relative flex aspect-[4/3] items-center justify-center bg-navy bg-grid">
+                <div className="relative flex aspect-[4/3] items-center justify-center bg-glacier bg-grid-light">
                   {m.photo ? (
                     <img src={m.photo} alt={m.name} className="h-full w-full object-cover" loading="lazy" />
                   ) : (
                     <div className="text-center">
-                      <span className="inline-flex h-24 w-24 items-center justify-center rounded-full bg-vital/15 text-3xl font-extrabold text-vital ring-2 ring-vital/40" dir="ltr">
+                      <span className="inline-flex h-24 w-24 items-center justify-center rounded-full bg-vital/15 text-3xl font-extrabold text-vital-700 ring-2 ring-vital/40" dir="ltr">
                         {m.initials}
                       </span>
-                      <p className="mt-3 text-xs text-white/60">{T.photoPlaceholder}</p>
+                      <p className="mt-3 text-xs text-muted">{T.photoPlaceholder}</p>
                     </div>
                   )}
                 </div>
@@ -51,7 +51,7 @@ export default function Team() {
                       <span className="sr-only">({t.common.externalLink})</span>
                     </a>
                   ) : (
-                    <p className="mt-3 inline-flex items-center gap-1.5 text-xs text-slate-400">
+                    <p className="mt-3 inline-flex items-center gap-1.5 text-xs text-muted">
                       <Linkedin className="h-4 w-4" aria-hidden="true" /> {T.linkedinPending}
                     </p>
                   )}

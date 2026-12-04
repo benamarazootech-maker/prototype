@@ -7,6 +7,15 @@ React 18 · TypeScript · Vite 6 · Tailwind CSS 4 · Recharts · Lucide · Reac
 > **n'envoie rien**, et plusieurs informations sont marquées **« à vérifier avant publication »**
 > (voir [CONTENT_REVIEW.md](CONTENT_REVIEW.md)).
 
+## V2.0 — Solar Intelligence
+
+Palette claire, photos réelles sous licence libre, visionneuse 3D interactive (Three.js, modèle **conceptuel**),
+menu mobile accessible, tableau de bord avec vue tableau et export CSV simulé, CSP, données structurées.
+Voir [AUDIT_V2.md](AUDIT_V2.md), [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md), [TEST_REPORT_V2.md](TEST_REPORT_V2.md),
+[PERFORMANCE_REPORT_V2.md](PERFORMANCE_REPORT_V2.md).
+
+Photos : sources dans `assets-src/photos/` → `node scripts/optimize-images.mjs` → `public/images/photos/` (crédits : `public/images/photos/CREDITS.md`).
+
 ## Démarrage rapide (Windows)
 
 Prérequis : [Node.js LTS](https://nodejs.org) (version 20 ou plus récente).

@@ -5,8 +5,11 @@
  * voir docs/GUIDE_EDITION.md.
  */
 export const site = {
-  /** Domaine définitif — À CONFIRMER avant mise en ligne (utilisé pour le SEO / hreflang). */
-  url: 'https://www.example.com',
+  /**
+   * URL de production actuelle (déploiement Vercel). À remplacer par le domaine officiel
+   * quand il existera (+ public/sitemap.xml, public/robots.txt, index.html).
+   */
+  url: 'https://heliobiotrack-a-391c.vercel.app',
 
   /** Langue par défaut. */
   defaultLang: 'fr' as const,

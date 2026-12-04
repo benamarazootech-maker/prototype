@@ -30,6 +30,20 @@
 
 Les fichiers `trainee.env` / `cf.env` éventuels ne doivent jamais être ajoutés au dépôt.
 
+## Plan de retour arrière (rollback)
+
+- **Version de référence V1** : commit `02693d9` (déploiement Vercel `dpl_Bqvsc4vW1n8gkbNRAuxjndEGvkFb`).
+- **Le plus rapide** : tableau de bord Vercel → projet *heliobiotrack* → *Deployments* → déploiement V1 → **Instant Rollback**.
+- **Par Git (sans réécrire l'historique)** :
+
+```powershell
+git switch main
+git revert --no-edit <hash-du-commit-de-fusion-V2>
+git push
+```
+
+Ne jamais utiliser `git push --force` sur `main`.
+
 ## Image de partage
 
 `public/images/og-image.svg` est fournie en SVG ; la plupart des réseaux sociaux exigent un PNG/JPG

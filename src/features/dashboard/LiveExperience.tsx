@@ -15,6 +15,7 @@ import {
   BatteryLow,
   Bell,
   CloudSun,
+  Download,
   Droplets,
   Gauge,
   HeartPulse,
@@ -26,7 +27,7 @@ import {
 } from 'lucide-react';
 import { fmt, useI18n } from '../../hooks/useI18n';
 import type { RiskLevel } from '../../utils/thi';
-import { HERD, NOW_HOUR, SCENARIOS, formatHour, series24h, series7d, snapshot, type Animal, type ScenarioId } from './simulation';
+import { HERD, NOW_HOUR, SCENARIOS, formatHour, series24h, series7d, snapshot, type Animal, type Point, type ScenarioId } from './simulation';
 
 export const RISK_STYLE: Record<RiskLevel, { text: string; bg: string; ring: string; dot: string; hex: string }> = {
   low: { text: 'text-vital-700', bg: 'bg-vital-50', ring: 'ring-vital/40', dot: 'bg-vital', hex: '#12B886' },
@@ -36,6 +37,19 @@ export const RISK_STYLE: Record<RiskLevel, { text: string; bg: string; ring: str
 };
 
 const COMPARE_COLORS = ['#0B253C', '#12B886', '#F4B942'];
+
+/** Export CSV des données SIMULÉES uniquement (généré dans le navigateur, rien n'est envoyé). */
+function downloadCsv(rows: Point[], filename: string, label: string) {
+  const head = 'time,body_temp_C,heart_rate_bpm,ambient_temp_C,humidity_pct_simulated,thi_simulated';
+  const lines = rows.map((p) => [p.label, p.body, p.hr, p.ambient, p.humidity, p.thi].map((v) => (v === null ? '' : String(v))).join(','));
+  const csv = `# ${label}\n${head}\n${lines.join('\n')}\n`;
+  const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
 
 function Kpi({ icon: Icon, label, value, unit, hint, tone = 'navy' }: { icon: LucideIcon; label: string; value: string; unit?: string; hint?: string; tone?: 'navy' | 'vital' | 'solar' | 'alert' | 'slate' }) {
   const toneCls = { navy: 'text-navy', vital: 'text-vital-700', solar: 'text-solar-800', alert: 'text-alert-700', slate: 'text-slate-500' }[tone];
@@ -109,15 +123,15 @@ export default function LiveExperience() {
   return (
     <div className="space-y-8">
       {/* barre d'état */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-navy px-5 py-4 text-white">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line bg-glacier px-5 py-4 text-navy">
         <div className="flex flex-wrap items-center gap-3">
-          <span className="rounded-lg bg-white/10 px-3 py-1.5 font-mono text-sm font-bold" dir="ltr">
-            {L.animal} {animal.id}
+          <span className="rounded-lg bg-white px-3 py-1.5 text-sm font-bold ring-1 ring-line">
+            {L.animal} <span className="font-mono" dir="ltr">{animal.id}</span>
           </span>
           <span className="rounded-full bg-solar px-3 py-1 text-xs font-bold text-navy">{L.mode}</span>
-          <span className="text-sm text-white/70">{fmt(L.nowLabel, { time: formatHour(NOW_HOUR) })}</span>
+          <span className="text-sm text-muted">{fmt(L.nowLabel, { time: formatHour(NOW_HOUR) })}</span>
         </div>
-        <span className={`inline-flex items-center gap-2 text-sm font-semibold ${snap.online ? 'text-vital' : 'text-solar'}`}>
+        <span className={`inline-flex items-center gap-2 text-sm font-semibold ${snap.online ? 'text-vital-700' : 'text-solar-800'}`}>
           {snap.online ? <Wifi className="h-4 w-4" aria-hidden="true" /> : <WifiOff className="h-4 w-4" aria-hidden="true" />}
           {snap.online ? L.online : L.offline}
         </span>
@@ -219,7 +233,46 @@ export default function LiveExperience() {
               </ResponsiveContainer>
             </div>
           </div>
-          <p className="mt-3 text-xs text-muted">{t.common.unitsNote}</p>
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xs text-muted">{t.common.unitsNote}</p>
+            <button
+              type="button"
+              onClick={() => downloadCsv(data, `hbt-simulation-${animal.id}-${scenario}-${range}.csv`, L.csvLabel)}
+              className="inline-flex min-h-10 items-center gap-2 rounded-full border border-line px-4 text-xs font-bold text-navy hover:bg-mist"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              {L.exportCsv}
+            </button>
+          </div>
+          <details className="mt-3 rounded-xl border border-line">
+            <summary className="cursor-pointer px-4 py-2.5 text-sm font-semibold">{L.tableView}</summary>
+            <div className="max-h-72 overflow-auto">
+              <table className="w-full text-xs" dir="ltr">
+                <thead className="sticky top-0 bg-mist">
+                  <tr>
+                    {['', L.chartBody, L.chartHr, L.chartAmbient, L.chartThi].map((h) => (
+                      <th key={h} scope="col" className="px-3 py-2 text-start font-semibold">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="num">
+                  {data.map((p) => (
+                    <tr key={p.label} className="border-t border-line">
+                      <th scope="row" className="px-3 py-1.5 text-start font-medium">
+                        {p.label}
+                      </th>
+                      <td className="px-3 py-1.5">{p.body ?? '—'}</td>
+                      <td className="px-3 py-1.5">{p.hr ?? '—'}</td>
+                      <td className="px-3 py-1.5">{p.ambient ?? '—'}</td>
+                      <td className="px-3 py-1.5">{p.thi ?? '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
         </div>
 
         <div className="rounded-2xl border border-slate-200 bg-white p-5">

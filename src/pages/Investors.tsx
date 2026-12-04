@@ -17,10 +17,10 @@ export default function Investors() {
           <ButtonLink to={path('/contact?subject=meeting&profile=investor')} variant="solar" icon={CalendarDays}>
             {I.ctas.meeting}
           </ButtonLink>
-          <ButtonLink to={path('/contact?subject=founder')} variant="onDark" icon={Mail}>
+          <ButtonLink to={path('/contact?subject=founder')} variant="ghost" icon={Mail}>
             {I.ctas.founder}
           </ButtonLink>
-          <ButtonLink to={path('/contact?subject=partnership')} variant="onDark" icon={Handshake}>
+          <ButtonLink to={path('/contact?subject=partnership')} variant="ghost" icon={Handshake}>
             {I.ctas.partnership}
           </ButtonLink>
         </div>

@@ -39,7 +39,7 @@ export function ButtonLink({
 }
 
 /* ---------- Sections ---------- */
-type Tone = 'light' | 'mist' | 'dark';
+type Tone = 'light' | 'mist' | 'glacier' | 'dark';
 export function Section({
   id,
   eyebrow,
@@ -57,17 +57,21 @@ export function Section({
   children?: ReactNode;
   className?: string;
 }) {
-  const bg = tone === 'dark' ? 'bg-navy text-white bg-grid' : tone === 'mist' ? 'bg-mist' : 'bg-white';
+  const bg =
+    tone === 'dark' ? 'bg-navy text-white bg-grid' : tone === 'mist' ? 'bg-mist' : tone === 'glacier' ? 'bg-glacier' : 'bg-white';
   return (
-    <section id={id} className={`${bg} py-16 sm:py-20 ${className}`} aria-labelledby={id && title ? `${id}-title` : undefined}>
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id={id} className={`${bg} py-16 sm:py-24 ${className}`} aria-labelledby={id && title ? `${id}-title` : undefined}>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 2xl:max-w-[88rem]">
         {(eyebrow || title || intro) && (
           <header className="mb-10 max-w-3xl">
             {eyebrow && (
-              <p className={`mb-3 text-xs font-bold uppercase tracking-[0.18em] ${tone === 'dark' ? 'text-vital' : 'text-vital-700'}`}>{eyebrow}</p>
+              <p className={`mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] ${tone === 'dark' ? 'text-vital' : 'text-vital-700'}`}>
+                <span className="h-px w-6 bg-current" aria-hidden="true" />
+                {eyebrow}
+              </p>
             )}
             {title && (
-              <h2 id={id ? `${id}-title` : undefined} className="text-2xl font-extrabold tracking-tight sm:text-3xl lg:text-4xl">
+              <h2 id={id ? `${id}-title` : undefined} className="t-h2">
                 {title}
               </h2>
             )}
@@ -80,16 +84,48 @@ export function Section({
   );
 }
 
-export function PageHeader({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro?: string; children?: ReactNode }) {
+export interface Photo {
+  /** Nom de base dans public/images/photos (ex. 'cow-portrait') — variantes -800 / -1600 en WebP. */
+  name: string;
+  alt: string;
+}
+
+/** Photo responsive (WebP 800/1600) avec mention « image d'illustration ». */
+export function PhotoImg({ photo, className = '', sizes = '(min-width: 1024px) 50vw, 100vw', eager = false }: { photo: Photo; className?: string; sizes?: string; eager?: boolean }) {
   return (
-    <div className="relative overflow-hidden bg-navy bg-grid text-white">
-      <div className="pointer-events-none absolute -top-24 end-[-10%] h-72 w-72 rounded-full bg-vital/20 blur-3xl" aria-hidden="true" />
-      <div className="pointer-events-none absolute -bottom-24 start-[-5%] h-60 w-60 rounded-full bg-solar/10 blur-3xl" aria-hidden="true" />
-      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-vital">{eyebrow}</p>
-        <h1 className="max-w-4xl text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">{title}</h1>
-        {intro && <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/75 sm:text-lg">{intro}</p>}
-        {children}
+    <img
+      src={`/images/photos/${photo.name}-800.webp`}
+      srcSet={`/images/photos/${photo.name}-800.webp 800w, /images/photos/${photo.name}-1600.webp 1600w`}
+      sizes={sizes}
+      alt={photo.alt}
+      width={800}
+      height={530}
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+      {...({ fetchpriority: eager ? 'high' : 'auto' } as Record<string, string>)}
+      className={`object-cover ${className}`}
+    />
+  );
+}
+
+export function PageHeader({ eyebrow, title, intro, children, photo }: { eyebrow: string; title: string; intro?: string; children?: ReactNode; photo?: Photo }) {
+  return (
+    <div className="relative overflow-hidden border-b border-line bg-glacier bg-grid-light text-navy">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:px-8 2xl:max-w-[88rem]">
+        <div className={photo ? 'lg:col-span-7' : 'lg:col-span-10'}>
+          <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-vital-700">
+            <span className="h-px w-6 bg-current" aria-hidden="true" />
+            {eyebrow}
+          </p>
+          <h1 className="t-h1 max-w-4xl">{title}</h1>
+          {intro && <p className="t-lead mt-5 max-w-3xl text-muted">{intro}</p>}
+          {children}
+        </div>
+        {photo && (
+          <div className="hidden lg:col-span-5 lg:block">
+            <PhotoImg photo={photo} eager sizes="40vw" className="aspect-[4/3] w-full rounded-[1.75rem] shadow-[0_30px_60px_-30px_rgba(11,37,60,0.45)]" />
+          </div>
+        )}
       </div>
     </div>
   );

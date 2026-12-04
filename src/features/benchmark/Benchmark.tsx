@@ -142,7 +142,7 @@ export default function Benchmark() {
               {products.map((p) => (
                 <th key={p.id} scope="col" className={`min-w-40 p-3 text-start align-top ${p.isHbt ? 'bg-vital text-navy' : ''}`}>
                   <span className="block font-bold">{p.isHbt ? 'HeliobiotracK' : p.maker}</span>
-                  <span className="block text-xs font-medium opacity-80">{p.product}</span>
+                  <span className="block text-xs font-medium">{p.product}</span>
                   {!p.isHbt && <span className="mt-1 block text-[0.65rem] font-normal opacity-70">{B.modelToConfirm}</span>}
                   {p.officialUrl && (
                     <a href={p.officialUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex items-center gap-1 text-[0.68rem] font-semibold text-vital underline">

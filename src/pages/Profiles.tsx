@@ -23,7 +23,7 @@ export default function Profiles() {
 
   return (
     <>
-      <PageHeader eyebrow={P.eyebrow} title={P.title} intro={P.intro} />
+      <PageHeader eyebrow={P.eyebrow} title={P.title} intro={P.intro} photo={{ name: 'cow-portrait', alt: t.photos.cowPortrait }} />
       <Section tone="light">
         <div role="tablist" aria-label={P.eyebrow} className="flex flex-wrap gap-2">
           {PROFILES.map((p) => {

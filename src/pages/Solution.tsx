@@ -59,7 +59,7 @@ export default function Solution() {
 
   return (
     <>
-      <PageHeader eyebrow={S.eyebrow} title={S.title} intro={S.intro} />
+      <PageHeader eyebrow={S.eyebrow} title={S.title} intro={S.intro} photo={{ name: 'solar-field', alt: t.photos.solar }} />
 
       <Section tone="light">
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4" onMouseEnter={() => setAuto(false)} onFocus={() => setAuto(false)}>
@@ -72,17 +72,17 @@ export default function Solution() {
                   type="button"
                   onClick={() => setActive(i)}
                   aria-pressed={on}
-                  className={`h-full w-full rounded-2xl border p-6 text-start transition-all ${on ? 'border-vital bg-navy text-white glow-vital' : 'border-slate-200 bg-white hover:border-navy/30'}`}
+                  className={`h-full w-full rounded-2xl border p-6 text-start transition-all ${on ? 'border-vital bg-vital-50 ring-2 ring-vital' : 'border-slate-200 bg-white hover:border-navy/30'}`}
                 >
                   <div className="flex items-center justify-between">
-                    <span className={`num text-sm font-extrabold ${on ? 'text-vital' : 'text-vital-700'}`}>0{i + 1}</span>
-                    <Icon className={`h-6 w-6 ${on ? 'text-vital' : 'text-navy'}`} aria-hidden="true" />
+                    <span className={`num text-sm font-extrabold text-vital-700`}>0{i + 1}</span>
+                    <Icon className={`h-6 w-6 ${on ? 'text-vital-700' : 'text-navy'}`} aria-hidden="true" />
                   </div>
                   <div className="mt-4">
                     <StepArt i={i} active={on} />
                   </div>
                   <h3 className="mt-3 text-xl font-extrabold uppercase tracking-wide">{s.title}</h3>
-                  <p className={`mt-2 text-sm leading-relaxed ${on ? 'text-white/80' : 'text-muted'}`}>{s.text}</p>
+                  <p className={`mt-2 text-sm leading-relaxed ${on ? 'text-navy/80' : 'text-muted'}`}>{s.text}</p>
                   <p className={`mt-4 inline-block rounded-full px-2.5 py-0.5 text-[0.7rem] font-semibold ${i < 2 ? 'bg-vital-50 text-vital-700' : 'bg-sky-50 text-sky-800'}`}>{S.stepStatus[i]}</p>
                 </button>
               </li>
@@ -127,10 +127,10 @@ export default function Solution() {
         </ol>
       </Section>
 
-      <Section id="impact" eyebrow={S.sustainEyebrow} title={S.sustainTitle} tone="dark">
+      <Section id="impact" eyebrow={S.sustainEyebrow} title={S.sustainTitle} tone="glacier">
         <ul className="flex flex-wrap gap-2">
           {S.impacts.map((i) => (
-            <li key={i} className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm">
+            <li key={i} className="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">
               {i}
             </li>
           ))}
@@ -138,15 +138,15 @@ export default function Solution() {
         <h3 className="mt-12 text-xl font-bold">{S.sdgTitle}</h3>
         <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {S.sdgs.map((g) => (
-            <li key={g.n} className="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <li key={g.n} className="rounded-2xl bg-white p-5 ring-1 ring-line">
               <span className="num inline-flex h-10 w-10 items-center justify-center rounded-xl bg-solar text-lg font-extrabold text-navy">{g.n}</span>
               <p className="mt-3 font-bold">{g.title}</p>
-              <p className="mt-1 text-sm text-white/70">{g.text}</p>
+              <p className="mt-1 text-sm text-muted">{g.text}</p>
             </li>
           ))}
         </ul>
         <div className="mt-6">
-          <Disclaimer tone="navy">{S.sdgNote}</Disclaimer>
+          <Disclaimer>{S.sdgNote}</Disclaimer>
         </div>
       </Section>
 

@@ -11,7 +11,7 @@ export default function Validation() {
   usePageMeta(V.title, V.intro);
   return (
     <>
-      <PageHeader eyebrow={V.eyebrow} title={V.title} intro={V.intro} />
+      <PageHeader eyebrow={V.eyebrow} title={V.title} intro={V.intro} photo={{ name: 'cow-front', alt: t.photos.cowFront }} />
       <Section tone="light">
         <KeyFigures />
         <p className="mt-4 text-sm text-muted">{V.figuresNote}</p>

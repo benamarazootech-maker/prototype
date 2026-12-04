@@ -1,382 +1,382 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Domaine provisoire : remplacer https://www.example.com par le domaine officiel (voir docs/DEPLOY_CLOUDFLARE.md) -->
+<!-- Domaine provisoire : remplacer https://heliobiotrack-a-391c.vercel.app par le domaine officiel (voir docs/DEPLOY_CLOUDFLARE.md) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.example.com/fr</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
   </url>
   <url>
-    <loc>https://www.example.com/en</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/about</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/about"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/about"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/about"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/about</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/about"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/about"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/about"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/about</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/about"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/about"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/about"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/about"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/climate</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/climate"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/climate"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/climate"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/climate"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/climate</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/climate"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/climate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/climate</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/climate"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/climate"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/climate"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/climate"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/climate</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/climate"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/climate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/climate</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/climate"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/climate"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/climate"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/climate"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/climate</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/climate"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/climate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/climate"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/solution</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/solution"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/solution"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/solution"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/solution"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/solution</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/solution"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/solution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/solution</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/solution"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/solution"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/solution"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/solution"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/solution</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/solution"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/solution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/solution</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/solution"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/solution"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/solution"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/solution"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/solution</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/solution"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/solution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/solution"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/demo</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/demo"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/demo"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/demo"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/demo"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/demo</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/demo"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/demo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/demo</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/demo"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/demo"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/demo"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/demo"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/demo</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/demo"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/demo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/demo</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/demo"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/demo"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/demo"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/demo"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/demo</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/demo"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/demo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/demo"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/validation</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/validation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/validation"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/validation"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/validation"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/validation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/validation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/validation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/validation</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/validation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/validation"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/validation"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/validation"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/validation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/validation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/validation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/validation</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/validation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/validation"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/validation"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/validation"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/validation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/validation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/validation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/validation"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/benchmark</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/benchmark"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/benchmark</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/benchmark"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/benchmark</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/benchmark"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/benchmark"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/benchmark"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/benchmark"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/profiles</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/profiles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/profiles"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/profiles"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/profiles"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/profiles</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/profiles"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/profiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/profiles</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/profiles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/profiles"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/profiles"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/profiles"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/profiles</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/profiles"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/profiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/profiles</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/profiles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/profiles"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/profiles"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/profiles"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/profiles</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/profiles"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/profiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/profiles"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/simulator</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/simulator"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/simulator"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/simulator"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/simulator"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/simulator</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/simulator"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/simulator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/simulator</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/simulator"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/simulator"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/simulator"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/simulator"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/simulator</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/simulator"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/simulator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/simulator</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/simulator"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/simulator"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/simulator"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/simulator"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/simulator</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/simulator"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/simulator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/simulator"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/business</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/business"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/business"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/business"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/business"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/business</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/business"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/business"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/business</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/business"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/business"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/business"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/business"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/business</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/business"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/business"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/business</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/business"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/business"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/business"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/business"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/business</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/business"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/business"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/business"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/team</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/team"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/team"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/team"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/team</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/team"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/team"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/team</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/team"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/team"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/team"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/team</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/team"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/team"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/team</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/team"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/team"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/team"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/team</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/team"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/team"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/team"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/research</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/research"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/research"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/research"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/research"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/research</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/research"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/research"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/research</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/research"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/research"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/research"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/research"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/research</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/research"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/research"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/research</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/research"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/research"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/research"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/research"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/research</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/research"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/research"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/research"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/roadmap</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/roadmap"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/roadmap</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/roadmap"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/roadmap</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/roadmap"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/roadmap"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/roadmap"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/investors</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/investors"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/investors"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/investors"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/investors"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/investors</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/investors"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/investors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/investors</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/investors"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/investors"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/investors"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/investors"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/investors</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/investors"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/investors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/investors</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/investors"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/investors"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/investors"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/investors"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/investors</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/investors"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/investors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/investors"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/faq</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/faq"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/faq"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/faq"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/faq</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/faq"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/faq"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/faq"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/faq</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/faq"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/faq"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/faq"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/faq"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/contact</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/contact"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/contact"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/contact</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/contact"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/contact"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/privacy"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/privacy"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/privacy"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/privacy"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/privacy"/>
   </url>
   <url>
-    <loc>https://www.example.com/fr/legal</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/legal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/legal"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/legal"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/fr/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
   </url>
   <url>
-    <loc>https://www.example.com/en/legal</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/legal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/legal"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/legal"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/en/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
   </url>
   <url>
-    <loc>https://www.example.com/ar/legal</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.example.com/fr/legal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/legal"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.example.com/fr/legal"/>
+    <loc>https://heliobiotrack-a-391c.vercel.app/ar/legal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heliobiotrack-a-391c.vercel.app/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://heliobiotrack-a-391c.vercel.app/ar/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heliobiotrack-a-391c.vercel.app/fr/legal"/>
   </url>
 </urlset>

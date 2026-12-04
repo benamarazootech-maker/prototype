@@ -30,16 +30,16 @@ export default function Benchmark() {
         </div>
         <BenchmarkTable />
       </Section>
-      <Section title={B.positioningTitle} tone="dark">
+      <Section title={B.positioningTitle} tone="glacier">
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {B.positioning.map((p) => (
-            <li key={p} className="rounded-2xl border border-white/10 bg-white/5 p-5 text-sm font-semibold">
+            <li key={p} className="rounded-2xl bg-white p-5 text-sm font-semibold ring-1 ring-line">
               {p}
             </li>
           ))}
         </ul>
         <div className="mt-6">
-          <Disclaimer tone="navy">{B.positioningNote}</Disclaimer>
+          <Disclaimer>{B.positioningNote}</Disclaimer>
         </div>
       </Section>
     </>

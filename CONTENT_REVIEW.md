@@ -25,13 +25,22 @@ Chaque contenu du site porte l'un des 4 statuts éditoriaux :
 | 7 | Statut de l'étape « Transmettre » (prototype testé ?) | « Prototype testé — à confirmer » | `src/locales/*` → `solution.stepStatus` |
 | 8 | Étape « Analyse des résultats » : en cours ? | en cours (à confirmer) | `src/data/content.ts` → `roadmap` |
 | 9 | Appellations HBT Essential / Professional / Enterprise | propositions | `src/locales/*` → `business.tiers` |
-| 10 | Domaine officiel du site | `https://www.example.com` | `src/config/site.ts`, `public/sitemap.xml`, `public/robots.txt` |
+| 10 | Domaine officiel du site | URL Vercel `https://heliobiotrack-a-391c.vercel.app` (V2) — domaine officiel à fournir | `src/config/site.ts`, `public/sitemap.xml`, `public/robots.txt`, `index.html` |
 | 11 | Coordonnées officielles (e-mail, WhatsApp Business, LinkedIn) | aucune | `src/config/site.ts` |
 | 12 | Mentions légales : forme juridique, adresse, hébergeur, directrice de publication | « [À compléter] » | `src/locales/*` → `legal` |
 | 13 | Politique de confidentialité : responsable de traitement | « [À compléter] » | `src/locales/*` → `privacy` |
 | 14 | Écriture officielle en arabe du nom de la fondatrice | laissé en caractères latins | `src/locales/ar` → `legal` |
 | 15 | Vidéo officielle | emplacement vide | `src/config/site.ts` → `officialVideoUrl` |
 | 16 | Logo officiel (s'il existe) | logo provisoire vectoriel | `src/config/site.ts` → `brand` |
+
+## Ajouts V2 à valider
+
+| # | Élément | État | Fichier |
+| --- | --- | --- | --- |
+| 17 | **Modèle 3D** : visualisation **conceptuelle** (module + panneau solaire + sangle thoracique), non basée sur des références approuvées du prototype. Étiquetée « pas le design final ». Remplacer par un modèle extérieur approuvé (GLB) si disponible. | conceptuel | `src/features/viewer3d/scene.ts` |
+| 18 | Position du dispositif en « vue animal » (sur le dos, derrière les antérieurs) : hypothèse visuelle à confirmer. | à confirmer | idem |
+| 19 | Textes des points d'intérêt 3D (dispositif externe, physiologie, environnement, solaire, connectivité, confort). | à relire | `src/locales/*` → `viewer.hotspots` |
+| 20 | **Photos d'illustration** Wikimedia Commons (CC BY / BY-SA) — ne représentent ni le prototype ni les essais. Remplacer par des photos réelles du projet dès qu'elles sont approuvées. | illustration | `public/images/photos/`, crédits dans Mentions légales |
 
 ## Références scientifiques à relire
 

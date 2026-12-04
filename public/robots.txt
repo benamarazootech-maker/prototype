@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Domaine provisoire - a remplacer avant mise en ligne
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://heliobiotrack-a-391c.vercel.app/sitemap.xml

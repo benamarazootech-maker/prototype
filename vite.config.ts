@@ -8,6 +8,8 @@ export default defineConfig({
   preview: { port: 4173, host: 'localhost' },
   build: {
     sourcemap: false,
+    // Three.js (≈ 520 kB brut / 132 kB gzip) est chargé à la demande, jamais dans le bundle initial.
+    chunkSizeWarningLimit: 600,
     rollupOptions: {
       output: {
         manualChunks: {

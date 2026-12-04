@@ -8,7 +8,7 @@ export default function About() {
   usePageMeta(A.title, A.intro);
   return (
     <>
-      <PageHeader eyebrow={A.eyebrow} title={A.title} intro={A.intro} />
+      <PageHeader eyebrow={A.eyebrow} title={A.title} intro={A.intro} photo={{ name: 'algeria-tikjda', alt: t.photos.tikjda }} />
       <Section title={A.originTitle} tone="light">
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="space-y-4 text-base leading-relaxed text-muted">
@@ -30,11 +30,11 @@ export default function About() {
           </div>
         </div>
       </Section>
-      <Section title={A.valuesTitle} tone="dark">
+      <Section title={A.valuesTitle} tone="glacier">
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {A.values.map((v, i) => (
-            <li key={v} className="rounded-2xl border border-white/10 bg-white/5 p-5">
-              <span className="num text-xs font-bold text-solar">{String(i + 1).padStart(2, '0')}</span>
+            <li key={v} className="rounded-2xl bg-white p-5 ring-1 ring-line">
+              <span className="num text-xs font-bold text-solar-800">{String(i + 1).padStart(2, '0')}</span>
               <p className="mt-2 font-semibold">{v}</p>
             </li>
           ))}
